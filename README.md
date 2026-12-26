@@ -46,7 +46,7 @@ The global HR & People Analytics market is valued at roughly **$5.3 billion to $
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Real-time operational people-ops dashboards tracking helpdesk SLAs, recruiting velocity, and attendance trends.
